@@ -1,0 +1,25 @@
+{
+  "name": "allianz-airasia-travel-insurance-automation",
+  "version": "1.0.0",
+  "description": "Allianz Technology Assessment – AirAsia Travel Insurance Integration Test Automation (Playwright + JavaScript)",
+  "author": "Hazim – Automation Test Engineer Assessment",
+  "license": "ISC",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:chrome": "npx playwright test --project='Desktop Chrome'",
+    "test:mobile": "npx playwright test --project='Mobile Safari'",
+    "test:debug": "npx playwright test --debug",
+    "test:suite1": "npx playwright test --grep 'Suite 1'",
+    "test:suite2": "npx playwright test --grep 'Suite 2'",
+    "test:suite3": "npx playwright test --grep 'Suite 3'",
+    "allure:generate": "npx allure generate allure-results --clean -o allure-report",
+    "allure:open": "npx allure open allure-report",
+    "report:html": "npx playwright show-report reports/html-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "allure-playwright": "^3.0.0",
+    "allure-commandline": "^2.29.0"
+  }
+}

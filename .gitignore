@@ -1,0 +1,10 @@
+node_modules/
+allure-results/
+allure-report/
+reports/html-report/
+reports/test-results.json
+reports/screenshots/*.png
+playwright-report/
+test-results/
+.env
+*.log
